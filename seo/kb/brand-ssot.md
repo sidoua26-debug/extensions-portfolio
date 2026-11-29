@@ -1,6 +1,6 @@
 # Brand SSOT: ExtensionGuy (https://extensionguy.me)
 
-Last updated: 2026-11-22  
+Last updated: 2026-11-29
 Source repository: `sidoua26-debug/extensions-portfolio`
 
 ## Portfolio Overview
@@ -43,6 +43,10 @@ Derived from `store-versions.json`:
    - Clipboard: "Copy LaTeX" copies generated markup to clipboard; images are not copied to clipboard and must be downloaded in the archive.
 2. **Client-Side PDF Redaction Tool / Offline PDF Studio** (`/pdf-tools/`)
    - Technology: Client-side canvas redaction and PDF reconstruction using `pdf-lib` and `pdfjs-dist`.
+   - Mechanics: Selective page rasterization renders marked pages to high-density bitmap canvases with blackout boxes drawn directly into pixel data, eliminating underlying text operators (`Tj`, `TJ`, `BT`...`ET`), font streams, and vector paths. Unmarked pages are copied directly as vector pages via `pdf-lib` `copyPages()`, preserving sharp fonts and orientation.
+   - Metadata Handling: Document Information dictionary strings are cleared to empty strings and timestamps set to 1970-01-01T00:00:00.000Z. Catalog-level metadata references (`AcroForm`, `Metadata`, etc.) are omitted from the exported document.
+   - Boundaries: 25 MB file size limit, 200 pages maximum, unencrypted PDFs only. Initial application loading requires network connectivity; offline processing was demonstrated after the application and PDF.js worker were loaded into browser memory. Rasterization removes the original searchable text layer from marked pages, while blackout boxes cover selected regions in the resulting image. Visible text outside blackout boxes remains OCR-recoverable; text extraction checks alone do not certify complete document sanitization. Rotated unmarked pages preserve orientation when copied, but coordinate accuracy on rotated pages is unverified. Embedded images and form fields on unmarked pages are not inspected or sanitized. Manual review required across all pages.
+   - Associated Proof Cards: `proof-pdf-redaction-zero-network-egress`, `proof-pdf-redaction-selective-rasterization`.
 
 ---
 
