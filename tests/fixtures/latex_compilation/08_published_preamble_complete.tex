@@ -1,0 +1,70 @@
+\documentclass[11pt,a4paper]{article}
+
+% Input and font encoding
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Pandoc compatibility definitions
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\usepackage{graphicx}
+\makeatletter
+\@ifundefined{pandocbounded}{%
+  \newsavebox\pandoc@box
+  \newcommand*\pandocbounded[1]{%
+    \sbox\pandoc@box{#1}%
+    \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+    \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+    \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi%
+    \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+    \else\usebox{\pandoc@box}%
+    \fi%
+  }%
+}{}
+\makeatother
+
+% Required packages for tables, figures, and math
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{calc}
+\usepackage{amsmath,amssymb}
+\usepackage{multirow}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{Document Section}
+
+% 1. Representative list with tightlist
+\subsection{Lists}
+\begin{itemize}
+  \tightlist
+  \item First compact bullet
+  \item Second compact bullet
+\end{itemize}
+
+% 2. Representative bounded image
+\subsection{Figures}
+\noindent\pandocbounded{\includegraphics{small.png}}
+
+% 3. Representative table
+\subsection{Tables}
+\begin{tabular}{>{\raggedright\arraybackslash}p{(\linewidth-4\tabcolsep)*\real{0.45}} >{\raggedright\arraybackslash}p{(\linewidth-4\tabcolsep)*\real{0.55}}}
+\toprule
+Metric & Verified Status \\
+\midrule
+Macro Compatibility & Defined \\
+Table Environment & Supported \\
+\bottomrule
+\end{tabular}
+
+% 4. Representative math equations
+\subsection{Equations}
+\begin{equation}
+E = mc^2 \quad \text{and} \quad \sum_{i=1}^{n} x_i \in \mathbb{R}
+\end{equation}
+
+\end{document}

@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Fix Common Pandoc LaTeX Errors in Overleaf — ExtensionGuy</title>
-  <meta name="description" content="Resolve Undefined control sequence errors, missing packages, and Pandoc macros in Overleaf. Fix tightlist, pandocbounded, and table compilation issues.">
+  <title>Fix Pandoc LaTeX Errors in Overleaf: tightlist &amp; pandocbounded | ExtensionGuy</title>
+  <meta name="description" content="Fix Pandoc LaTeX errors in Overleaf, including undefined tightlist and pandocbounded commands, table errors, missing packages and image paths.">
 
   <link rel="canonical" href="https://extensionguy.me/guides/fix-pandoc-latex-errors-in-overleaf/">
   <link rel="alternate" hreflang="en" href="https://extensionguy.me/guides/fix-pandoc-latex-errors-in-overleaf/">
   <link rel="alternate" hreflang="x-default" href="https://extensionguy.me/guides/fix-pandoc-latex-errors-in-overleaf/">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Fix Common Pandoc LaTeX Errors in Overleaf">
-  <meta property="og:description" content="Resolve Undefined control sequence errors, missing packages, and Pandoc macros in Overleaf. Fix tightlist, pandocbounded, and table compilation issues.">
+  <meta property="og:title" content="Fix Pandoc LaTeX Errors in Overleaf: tightlist &amp; pandocbounded">
+  <meta property="og:description" content="Fix Pandoc LaTeX errors in Overleaf, including undefined tightlist and pandocbounded commands, table errors, missing packages and image paths.">
   <meta property="og:url" content="https://extensionguy.me/guides/fix-pandoc-latex-errors-in-overleaf/">
-  <meta property="og:image" content="https://extensionguy.me/assets/og/home-1200x630.png?v=2">
+  <meta property="og:image" content="https://extensionguy.me/assets/og/guide-fix-pandoc-latex-errors-in-overleaf-1200x630.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Fix Common Pandoc LaTeX Errors in Overleaf">
-  <meta name="twitter:description" content="Resolve Undefined control sequence errors, missing packages, and Pandoc macros in Overleaf. Fix tightlist, pandocbounded, and table compilation issues.">
-  <meta name="twitter:image" content="https://extensionguy.me/assets/og/home-1200x630.png?v=2">
+  <meta name="twitter:title" content="Fix Pandoc LaTeX Errors in Overleaf: tightlist &amp; pandocbounded">
+  <meta name="twitter:description" content="Fix Pandoc LaTeX errors in Overleaf, including undefined tightlist and pandocbounded commands, table errors, missing packages and image paths.">
+  <meta name="twitter:image" content="https://extensionguy.me/assets/og/guide-fix-pandoc-latex-errors-in-overleaf-1200x630.png?v=2">
 
   <link rel="icon" type="image/png" sizes="96x96" href="../../assets/icons/favicon-96.png">
   <link rel="icon" type="image/png" sizes="48x48" href="../../assets/icons/favicon-48.png?v=2">
@@ -31,7 +31,6 @@
   <link rel="icon" href="/favicon.ico?v=2" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="../../assets/icons/apple-touch-icon.png?v=2">
   <meta name="theme-color" content="#0f172a">
-
 
   <link rel="preload" href="../../assets/fonts/manrope-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -62,6 +61,35 @@
       max-width: 100%;
       box-sizing: border-box;
     }
+    .jump-nav {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-page);
+      border-radius: var(--r-md);
+      padding: 16px 20px;
+      margin-bottom: 32px;
+    }
+    .jump-nav-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .jump-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.88rem;
+    }
+    .jump-links a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
   </style>
 
   <script type="application/ld+json">
@@ -71,10 +99,10 @@
     {
       "@type": ["Article", "TechArticle"],
       "@id": "https://extensionguy.me/guides/fix-pandoc-latex-errors-in-overleaf/#article",
-      "headline": "How to Fix Common Pandoc LaTeX Errors in Overleaf",
-      "description": "Resolve Undefined control sequence errors, missing packages, and Pandoc macros in Overleaf. Fix tightlist, pandocbounded, and table compilation issues.",
+      "headline": "Fix Pandoc LaTeX Errors in Overleaf: tightlist & pandocbounded",
+      "description": "Fix Pandoc LaTeX errors in Overleaf, including undefined tightlist and pandocbounded commands, table errors, missing packages and image paths.",
       "datePublished": "2026-11-09",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-11-29",
       "inLanguage": "en",
       "author": {
         "@type": "Person",
@@ -150,15 +178,32 @@
     <header style="margin-bottom: 32px; border-bottom: 1px solid var(--border-page); padding-bottom: 24px;">
       <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 12px;">
         <span class="badge badge-subtle">Compilation Guide</span>
-        <span style="font-size: 0.85rem; color: var(--text-tertiary);">November 2026 &middot; 8 min read</span>
+        <span style="font-size: 0.85rem; color: var(--text-tertiary);">Updated November 2026 &middot; 8 min read</span>
       </div>
       <h1 style="font-size: clamp(1.85rem, 4.5vw, 2.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; color: var(--text-main); margin-bottom: 16px;">
         How to Fix Common Pandoc LaTeX Errors in Overleaf
       </h1>
       <p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-        When converting Markdown or Word documents to LaTeX with Pandoc and pasting the result into Overleaf, compilation halts frequently on missing macros and undeclared packages. Here is how to diagnose and resolve these errors cleanly.
+        Pandoc-generated LaTeX fragments can fail to compile in Overleaf when the destination document lacks required packages or macros such as \tightlist and \pandocbounded. Adding the necessary compatibility definitions and packages to your preamble before \begin{document} resolves these missing-command errors.
       </p>
     </header>
+
+    <!-- Fast Diagnostic Navigation Index -->
+    <nav class="jump-nav" aria-label="Troubleshooting Topics">
+      <div class="jump-nav-title">Diagnostic Jump Index</div>
+      <ul class="jump-links">
+        <li><a href="#why-overleaf-fails">1. Root cause</a></li>
+        <li><a href="#tightlist">2. \tightlist error</a></li>
+        <li><a href="#pandocbounded">3. \pandocbounded error</a></li>
+        <li><a href="#packages">4. Missing packages &amp; tables</a></li>
+        <li><a href="#media">5. Image paths &amp; media folder</a></li>
+        <li><a href="#modes">6. Fragment vs standalone</a></li>
+        <li><a href="#preamble">7. Minimal preamble template</a></li>
+        <li><a href="#workflow">8. Overleaf verification steps</a></li>
+        <li><a href="#limits">9. Static checking limits</a></li>
+        <li><a href="#references">10. Primary references</a></li>
+      </ul>
+    </nav>
 
     <!-- Interactive Checker Callout -->
     <div style="background: var(--bg-surface); border: 1px solid var(--border-page); border-left: 4px solid var(--accent); border-radius: 0 var(--r-md) var(--r-md) 0; padding: 20px; margin-bottom: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;">
@@ -167,32 +212,32 @@
           Interactive Diagnostic Playground Available
         </strong>
         <span style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;">
-          Paste your snippet into our browser-local checker to instantly highlight missing packages and copy required preamble definitions.
+          Paste your snippet into our browser-local checker to inspect missing packages and copy required preamble definitions.
         </span>
       </div>
       <a href="../../demos/overleaf-preamble-checker/" class="btn btn-primary btn-sm" style="flex-shrink: 0;">Open Preamble Checker &rarr;</a>
     </div>
 
     <!-- Section 1: Introduction & Root Cause -->
-    <section style="margin-bottom: 40px;">
+    <section id="why-overleaf-fails" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        1. Why Overleaf Fails on Raw Pandoc Code
+        1. Why Pandoc LaTeX fragments can fail in Overleaf
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Pandoc is an outstanding multi-format document engine, but its output format depends on whether you run it in standalone mode or fragment mode. By default, running <code>pandoc input.docx -o output.tex</code> produces a LaTeX <em>fragment</em>. Fragments contain only document body elements—such as paragraphs, headings, bullet lists, and tables—without a document class or package imports.
+        Pandoc generates LaTeX fragments by default rather than complete standalone documents. Running a standard command such as <code>pandoc input.docx -o output.tex</code> exports only document body elements: paragraphs, section headers, compact bullet lists, and tables. It omits the <code>\documentclass</code> statement and package loading declarations.
       </p>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        When authors paste these fragments into a pre-existing Overleaf template or a standard <code>\documentclass{article}</code> document, pdfLaTeX throws <code>Undefined control sequence</code> errors. The standard TeX distribution provides hundreds of packages, but standard document classes do not load them automatically.
+        When authors paste these fragments into an existing Overleaf document or a journal template, pdfLaTeX throws <code>Undefined control sequence</code> errors. Standard LaTeX document classes such as <code>article</code>, <code>report</code>, or publisher-specific classes do not define Pandoc custom list macros or load specialized table packages by default.
       </p>
     </section>
 
     <!-- Section 2: Undefined \tightlist -->
-    <section style="margin-bottom: 40px;">
+    <section id="tightlist" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        2. Fixing Undefined Control Sequence: \tightlist
+        2. Fixing undefined control sequence: \tightlist
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        The most frequent error reported by researchers pasting Pandoc lists into Overleaf is:
+        A frequent compilation error encountered when pasting Pandoc lists into LaTeX templates is an undefined list macro:
       </p>
       <div class="callout-error">
         ! Undefined control sequence.<br>
@@ -200,7 +245,7 @@
         l.14 \tightlist
       </div>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Pandoc inserts <code>\tightlist</code> inside <code>itemize</code> and <code>enumerate</code> blocks to eliminate vertical paragraph spacing between list items, replicating Markdown's compact bullet style. Standard LaTeX document classes do not define <code>\tightlist</code>.
+        Pandoc inserts <code>\tightlist</code> inside <code>itemize</code> and <code>enumerate</code> blocks to remove vertical paragraph spacing between list items, matching Markdown compact list formatting. Because standard LaTeX classes do not include this macro, the compiler halts when it encounters the first list item.
       </p>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 10px;">
         <strong>The Solution:</strong> Add the following definition to your Overleaf document preamble before <code>\begin{document}</code>:
@@ -208,106 +253,174 @@
       <pre style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 14px 18px; font-family: var(--font-mono, monospace); font-size: 0.85rem; color: var(--text-main); overflow-x: auto; margin-bottom: 14px;">\providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}</pre>
       <p style="color: var(--text-secondary); line-height: 1.7;">
-        Using <code>\providecommand</code> rather than <code>\newcommand</code> is recommended practice: if your template or document class already defines <code>\tightlist</code>, <code>\providecommand</code> quietly stands down rather than throwing a duplicate command error.
+        Using <code>\providecommand</code> instead of <code>\newcommand</code> is recommended practice. If your template or publisher document class already defines <code>\tightlist</code>, <code>\providecommand</code> steps aside quietly without throwing a duplicate command error.
       </p>
     </section>
 
     <!-- Section 3: Undefined \pandocbounded -->
-    <section style="margin-bottom: 40px;">
+    <section id="pandocbounded" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        3. Fixing Undefined Control Sequence: \pandocbounded
+        3. Fixing undefined control sequence: \pandocbounded
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Starting with Pandoc version 3.2.1, figure graphics are wrapped in a special sizing macro:
+        Starting with Pandoc 3.2.1, graphic figures without explicit dimensions are wrapped in a bounding macro:
       </p>
       <div class="callout-error">
         ! Undefined control sequence.<br>
         l.28 \pandocbounded{\includegraphics[keepaspectratio]{fig1.png}}
       </div>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Older versions of Pandoc emitted bare <code>\includegraphics</code> or explicit point dimensions. Pandoc 3.2.1 introduced <code>\pandocbounded</code> to ensure that large figures shrink to fit within <code>\linewidth</code> while smaller diagrams maintain their natural dimensions without upscale blur.
+        Earlier Pandoc releases relied on global modifications to graphicx internals. Pandoc 3.2.1 introduced <code>\pandocbounded</code> directly into the default LaTeX template to scale oversized figures dynamically without breaking SVG inclusions. When compiling Pandoc 3.2.1 or newer output (including Pandoc 3.10) in an Overleaf template that lacks this definition, the compiler flags <code>\pandocbounded</code> as undefined.
       </p>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 10px;">
-        <strong>The Minimal Solution:</strong> If you only need compilation to succeed without automatic box bounding, add this dummy pass-through macro:
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        Choose <strong>one</strong> of the two solutions below depending on your document formatting requirements:
       </p>
-      <pre style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 14px 18px; font-family: var(--font-mono, monospace); font-size: 0.85rem; color: var(--text-main); overflow-x: auto; margin-bottom: 14px;">\providecommand{\pandocbounded}[1]{#1}</pre>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 10px;">
-        <strong>The Full Bounding Macro:</strong> To preserve Pandoc's responsive scaling behavior in Overleaf, insert the complete definition from the official Pandoc template:
-      </p>
-      <pre style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 14px 18px; font-family: var(--font-mono, monospace); font-size: 0.85rem; color: var(--text-main); overflow-x: auto; margin-bottom: 14px;">\makeatletter
-\newsavebox\pandoc@box
-\newcommand*\pandocbounded[1]{%
-  \sbox\pandoc@box{#1}%
-  \ifdim\wd\pandoc@box>\linewidth
-    \resizebox{\linewidth}{!}{\copy\pandoc@box}%
-  \else
-    \usebox\pandoc@box
-  \fi
-}
+
+      <div style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 18px; margin-bottom: 20px;">
+        <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">
+          Option 1: Minimal pass-through workaround
+        </h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; font-size: 0.9rem; margin-bottom: 10px;">
+          If you only need compilation to succeed quickly without automated figure scaling, add this pass-through macro to your preamble:
+        </p>
+        <pre style="background: var(--bg-muted); border: 1px solid var(--border-page); border-radius: var(--r-sm); padding: 12px 16px; font-family: var(--font-mono, monospace); font-size: 0.85rem; color: var(--text-main); overflow-x: auto; margin-bottom: 10px;">\providecommand{\pandocbounded}[1]{#1}</pre>
+        <p style="color: var(--text-tertiary); font-size: 0.85rem; line-height: 1.5; margin: 0;">
+          <strong>Warning:</strong> This workaround outputs the inner image without dimension constraints. Figures wider than <code>\linewidth</code> or taller than <code>\textheight</code> may extend into the margins or overflow the page.
+        </p>
+      </div>
+
+      <div style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 18px; margin-bottom: 14px;">
+        <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">
+          Option 2: Version-appropriate full bounding implementation
+        </h3>
+        <p style="color: var(--text-secondary); line-height: 1.6; font-size: 0.9rem; margin-bottom: 10px;">
+          To constrain oversized figures to printable boundaries while preserving smaller images at their native size, insert the official Pandoc template definition before <code>\begin{document}</code>:
+        </p>
+        <pre style="background: var(--bg-muted); border: 1px solid var(--border-page); border-radius: var(--r-sm); padding: 12px 16px; font-family: var(--font-mono, monospace); font-size: 0.84rem; color: var(--text-main); overflow-x: auto; margin-bottom: 10px;">\usepackage{graphicx}
+\makeatletter
+\@ifundefined{pandocbounded}{%
+  \newsavebox\pandoc@box
+  \newcommand*\pandocbounded[1]{%
+    \sbox\pandoc@box{#1}%
+    \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+    \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+    \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi%
+    \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+    \else\usebox{\pandoc@box}%
+    \fi%
+  }%
+}{}
 \makeatother</pre>
+        <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.5; margin: 0;">
+          This macro requires <code>\usepackage{graphicx}</code> to provide <code>\Gscale@div</code> and <code>\scalebox</code>. It measures both width and height, computes scale ratios against <code>\linewidth</code> and <code>\textheight</code>, and selects the smaller factor to preserve aspect ratio. Images smaller than the page boundaries remain unscaled. Wrapping the block in <code>\@ifundefined{pandocbounded}</code> avoids duplicate command errors if the macro was loaded by a parent class.
+        </p>
+      </div>
     </section>
 
     <!-- Section 4: Missing Packages for Tables & Figures -->
-    <section style="margin-bottom: 40px;">
+    <section id="packages" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        4. Missing LaTeX Packages: Tables and Figures
+        4. Missing LaTeX packages: tables and figures
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        When converting tables or graphical manuscripts, Pandoc relies on several standard packages that are not bundled in basic LaTeX document classes:
+        Pandoc table and figure writers rely on several foundational packages that must be declared explicitly in your preamble:
       </p>
       <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 16px;">
-        <li style="margin-bottom: 8px;">
-          <strong><code>\usepackage{booktabs}</code>:</strong> Required whenever you see <code>\toprule</code>, <code>\midrule</code>, or <code>\bottomrule</code>. Without it, TeX throws <code>Undefined control sequence \toprule</code>.
+        <li style="margin-bottom: 10px;">
+          <strong><code>\usepackage{booktabs}</code>:</strong> Required whenever your table uses horizontal rules such as <code>\toprule</code>, <code>\midrule</code>, or <code>\bottomrule</code>. Missing this package causes <code>Undefined control sequence \toprule</code>.
         </li>
-        <li style="margin-bottom: 8px;">
-          <strong><code>\usepackage{longtable}</code>:</strong> Required for multi-page tables. Missing it yields <code>Environment longtable undefined</code>.
+        <li style="margin-bottom: 10px;">
+          <strong><code>\usepackage{longtable}</code>:</strong> Required for multi-page tables. Omitting it yields <code>Environment longtable undefined</code>.
         </li>
-        <li style="margin-bottom: 8px;">
-          <strong><code>\usepackage{graphicx}</code>:</strong> Required for <code>\includegraphics</code>.
+        <li style="margin-bottom: 10px;">
+          <strong>Two-column table handling:</strong> In two-column document classes (such as <code>\documentclass[twocolumn]{article}</code> or IEEEtran), standard <code>longtable</code> halts with <code>! Package longtable Error: longtable not in 1-column mode</code>. Because <code>longtable</code> writes directly to the page vertical list to break across pages, wrapping an unchanged <code>longtable</code> inside a floating <code>table</code> or <code>table*</code> environment is invalid and causes compilation errors. Use one of these alternatives instead:
+          <ul style="margin-top: 6px; padding-left: 20px;">
+            <li>Switch to single-column layout if permitted by your document or journal class.</li>
+            <li>If the table fits on one page, replace <code>longtable</code> with standard <code>tabular</code> or <code>tabular*</code> inside <code>\begin{table}</code> (single column width) or <code>\begin{table*}</code> (full page width across both columns).</li>
+            <li>If multi-page tables are required in a two-column journal, consult publisher guidelines to place the table in a single-column appendix or use temporary column breaks (<code>\onecolumn ... \twocolumn</code>).</li>
+          </ul>
         </li>
-        <li style="margin-bottom: 8px;">
+        <li style="margin-bottom: 10px;">
+          <strong><code>\usepackage{graphicx}</code>:</strong> Required for image inclusions via <code>\includegraphics</code> and scaling calculations.
+        </li>
+        <li style="margin-bottom: 10px;">
           <strong><code>\usepackage{multirow}</code>:</strong> Required for merged cells spanning vertical table rows.
         </li>
-        <li style="margin-bottom: 8px;">
-          <strong><code>\usepackage{calc}</code> and <code>\usepackage{array}</code>:</strong> Used by Pandoc table column sizing algorithms to calculate proportional column widths (e.g., <code>&gt;{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.45}}</code>).
+        <li style="margin-bottom: 10px;">
+          <strong><code>\usepackage{calc}</code> and <code>\usepackage{array}</code>:</strong> Required for Pandoc table column sizing algorithms that compute proportional column widths, such as <code>p{(\linewidth - 4\tabcolsep) * \real{0.45}}</code>. In standard LaTeX tabular environments, each column includes left and right padding of <code>\tabcolsep</code> (totalling <code>2n\tabcolsep</code> for <code>n</code> columns, or <code>4\tabcolsep</code> for a two-column table). If outer margins are suppressed using <code>@{}</code> column specifications, the subtracted padding adjusts accordingly to prevent overfull box warnings.
+        </li>
+        <li style="margin-bottom: 10px;">
+          <strong><code>\usepackage{amsmath,amssymb}</code>:</strong> Required for mathematical symbols and aligned equation environments.
         </li>
       </ul>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-top: 12px; margin-bottom: 0;">
-        For comprehensive formatting patterns, multi-column alignment, and table preamble setup, see our companion <a href="../word-tables-to-latex/" style="color: var(--accent); text-decoration: underline;">Word tables to LaTeX guide</a>.
+        For complete table formatting patterns, multi-column alignment, and preamble setup, see our companion <a href="../word-tables-to-latex/" style="color: var(--accent); text-decoration: underline;">Word tables to LaTeX guide</a>.
       </p>
     </section>
 
-    <!-- Section 5: Standalone vs Fragment -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 5: Image Paths and Media Folder -->
+    <section id="media" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        5. Fragment Output Versus Standalone Documents
+        5. Missing image paths and the Overleaf media folder
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Understanding Pandoc's operating modes prevents hours of confusion:
+        When converting Markdown or DOCX manuscripts that contain diagrams and photos, Pandoc extracts media into a dedicated subfolder and outputs relative paths in LaTeX:
+      </p>
+      <div class="callout-error">
+        ! LaTeX Error: File `media/image1.png' not found.<br>
+        &lt;to be read again&gt;<br>
+        l.42 \includegraphics{media/image1.png}
+      </div>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        Overleaf compilers execute inside an isolated virtual container. If you upload only <code>main.tex</code> without the extracted images, the compiler cannot find the image files referenced in your markup.
+      </p>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 10px;">
+        <strong>How to upload images to Overleaf:</strong>
+      </p>
+      <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 14px;">
+        <li style="margin-bottom: 8px;">
+          <strong>For new projects from a ZIP:</strong> In your Overleaf dashboard, select <strong>New Project &rarr; Upload Project</strong> and choose the ZIP archive. Overleaf extracts the archive and preserves the internal directory structure, including the <code>media/</code> folder. Note that if the ZIP contains a LaTeX fragment, you must add a document class and preamble before compiling.
+        </li>
+        <li style="margin-bottom: 8px;">
+          <strong>For existing projects:</strong> In the left sidebar file tree, click the <strong>New Folder</strong> icon and name it <code>media</code>. Then select that folder and click <strong>Upload</strong> to add your extracted image files. Ensure that the folder name and image filenames match the casing inside <code>\includegraphics{media/...}</code> exactly.
+        </li>
+      </ul>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 0;">
+        When using our <a href="../../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">browser Word to LaTeX converter</a>, documents containing images automatically produce a downloadable ZIP package containing both the LaTeX source file and the synchronized <code>media/</code> directory. For offline conversion architecture, read our <a href="../docx-to-latex-offline/" style="color: var(--accent); text-decoration: underline;">offline DOCX to LaTeX guide</a>.
+      </p>
+    </section>
+
+    <!-- Section 6: Standalone vs Fragment -->
+    <section id="modes" style="margin-bottom: 40px;">
+      <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
+        6. Fragment output versus standalone documents
+      </h2>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        Understanding Pandoc output modes clarifies where code belongs in your Overleaf project:
       </p>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 16px;">
         <div style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 18px;">
-          <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">LaTeX Fragment</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">LaTeX fragment mode</h3>
           <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55; margin: 0;">
-            Produced by default in Pandoc CLI or when choosing <strong>LaTeX Fragment</strong> in our web converter. Ideal when pasting sections into an existing conference paper or collaborative journal template. Must be pasted <em>inside</em> <code>\begin{document}</code>.
+            Produced by default in Pandoc CLI or when selecting <strong>LaTeX Fragment</strong> in our web converter. Contains only document body elements without headers. Must be pasted <em>inside</em> <code>\begin{document}...\end{document}</code> in an existing Overleaf project. Uploading a fragment alone does not create a compilable document.
           </p>
         </div>
         <div style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 18px;">
-          <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">Standalone Document</h3>
+          <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">Standalone document mode</h3>
           <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55; margin: 0;">
-            Produced when passing <code>-s</code> or <code>--standalone</code> in Pandoc CLI or selecting <strong>Complete Document</strong> in our web converter. Includes <code>\documentclass</code> and package imports. Upload directly as <code>main.tex</code> in Overleaf.
+            Produced when passing <code>-s</code> or <code>--standalone</code> in Pandoc CLI or choosing <strong>Complete Document</strong> in our web converter. Includes <code>\documentclass</code>, package imports, and compatibility macros. Upload directly as <code>main.tex</code> in Overleaf.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Section 6: Minimal Working Preamble -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 7: Minimal Working Preamble -->
+    <section id="preamble" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        6. Minimal Working Overleaf Preamble
+        7. Minimal working Overleaf preamble
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Here is a concise, verified preamble template configured specifically to compile Pandoc-generated LaTeX without undefined sequence errors:
+        Here is a concise preamble template configured to resolve common Pandoc undefined macro and package errors:
       </p>
       <pre style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 16px 18px; font-family: var(--font-mono, monospace); font-size: 0.84rem; color: var(--text-main); line-height: 1.5; overflow-x: auto; margin-bottom: 16px;">\documentclass[11pt,a4paper]{article}
 
@@ -316,14 +429,28 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 
-% Pandoc compatibility definitions
+% Pandoc list compatibility
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 
-\providecommand{\pandocbounded}[1]{#1}
-
-% Required packages for tables, figures, and math
+% Pandoc figure bounding macro
 \usepackage{graphicx}
+\makeatletter
+\@ifundefined{pandocbounded}{%
+  \newsavebox\pandoc@box
+  \newcommand*\pandocbounded[1]{%
+    \sbox\pandoc@box{#1}%
+    \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+    \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+    \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi%
+    \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+    \else\usebox{\pandoc@box}%
+    \fi%
+  }%
+}{}
+\makeatother
+
+% Required packages for tables and math
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage{array}
@@ -339,47 +466,77 @@
 \end{document}</pre>
     </section>
 
-    <!-- Section 7: Checker Limitations -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 8: Step-by-Step Overleaf Verification Workflow -->
+    <section id="workflow" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        7. What Static Pre-flight Checking Cannot Detect
+        8. Step-by-step Overleaf verification workflow
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Our <a href="../../demos/overleaf-preamble-checker/" style="color: var(--accent); text-decoration: underline;">interactive checker</a> provides quick feedback on missing macros and packages. However, static analysis is not a full LaTeX compiler and cannot replace compiling in Overleaf or TeX Live:
+        Follow these steps to set up and compile your converted manuscript in Overleaf:
+      </p>
+      <ol style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 16px;">
+        <li style="margin-bottom: 10px;">
+          <strong>Set up the preamble:</strong> In your Overleaf project <code>main.tex</code>, paste the compatibility definitions (<code>\tightlist</code> and <code>\pandocbounded</code>) and required package declarations before <code>\begin{document}</code>.
+        </li>
+        <li style="margin-bottom: 10px;">
+          <strong>Insert the body text:</strong> Paste your Pandoc fragment between <code>\begin{document}</code> and <code>\end{document}</code>.
+        </li>
+        <li style="margin-bottom: 10px;">
+          <strong>Upload graphic assets:</strong> If your document references figures in a <code>media/</code> directory, create a <code>media</code> folder in the Overleaf project tree and upload the image files.
+        </li>
+        <li style="margin-bottom: 10px;">
+          <strong>Recompile and select engine:</strong> Click Recompile. Default pdfLaTeX handles standard documents with UTF-8 input and Latin accents. If your text requires complex non-Latin scripts (such as CJK, Arabic, or Devanagari) or OpenType system fonts via <code>fontspec</code>, open the Overleaf Menu in the top left corner and switch the Compiler setting to XeLaTeX or LuaLaTeX.
+        </li>
+      </ol>
+    </section>
+
+    <!-- Section 9: Checker Limitations -->
+    <section id="limits" style="margin-bottom: 40px;">
+      <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
+        9. What static pre-flight checking cannot detect
+      </h2>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        Our <a href="../../demos/overleaf-preamble-checker/" style="color: var(--accent); text-decoration: underline;">interactive preamble checker</a> provides quick diagnostic feedback on missing macros and packages. However, client-side static analysis is not a full LaTeX compiler and cannot replace compiling in Overleaf or TeX Live:
       </p>
       <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 16px;">
         <li style="margin-bottom: 8px;">
-          <strong>Missing Asset Files:</strong> If your document references <code>\includegraphics{figures/chart.png}</code>, static analysis confirms that <code>graphicx</code> is loaded, but it cannot know whether the image file is actually uploaded to your Overleaf project folder. For DOCX files converted with our <a href="../../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">browser DOCX-to-LaTeX converter</a>, download the ZIP when images are included. Upload the extracted <code>media/</code> folder alongside the <code>.tex</code> file and preserve the paths used by <code>\includegraphics</code>. Fragment output belongs inside an existing document; uploading images does not make a fragment a standalone main document.
+          <strong>Missing Asset Files:</strong> If your document references <code>\includegraphics{media/chart.png}</code>, static analysis confirms that <code>graphicx</code> is loaded, but it cannot verify whether the image file is actually uploaded to your Overleaf project folder. For DOCX files converted with our <a href="../../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">browser DOCX-to-LaTeX converter</a>, download the ZIP package when images are included. Upload the extracted <code>media/</code> folder alongside the <code>.tex</code> file and preserve the paths used by <code>\includegraphics</code>. Fragment output belongs inside an existing document; uploading images does not make a fragment a standalone main document.
         </li>
         <li style="margin-bottom: 8px;">
-          <strong>Citation Backend Conflicts:</strong> Choosing between <code>bibtex</code> and <code>biber</code>/<code>biblatex</code> requires matching the Overleaf project engine setting to your bibliography declarations.
+          <strong>Bibliography Processors vs Compilers:</strong> Choosing between <code>bibtex</code> and <code>biber</code> depends on your document package declarations (such as <code>natbib</code> versus <code>biblatex</code>). Overleaf's build system automatically runs the corresponding bibliography tool; switching the LaTeX compiler engine does not configure bibliography processing.
         </li>
         <li style="margin-bottom: 8px;">
-          <strong>Custom Class Clashes:</strong> Highly customized journal templates (e.g., IEEEtran, ACM, Elsevier) sometimes rename standard macros or redefine list environments with differing parameters.
+          <strong>Custom Class Clashes:</strong> Customized journal templates (such as IEEEtran, ACM, or Elsevier classes) sometimes rename standard macros or redefine list environments with differing parameters.
         </li>
       </ul>
       <p style="color: var(--text-secondary); line-height: 1.7;">
-        Static diagnostics are advisory. We advise you to recompile your document in Overleaf to confirm page breaks, floating figure placement, and bibliography resolution.
+        Static diagnostics are advisory. Recompile your document in Overleaf to confirm page breaks, floating figure placement, and bibliography resolution.
       </p>
     </section>
 
-    <!-- Section 8: Primary Documentation References -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 10: Primary Documentation References -->
+    <section id="references" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        8. Primary Documentation References
+        10. Primary documentation references
       </h2>
       <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px;">
         <li style="margin-bottom: 8px;">
-          <a href="https://pandoc.org/MANUAL.html" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Pandoc User’s Guide (Official Documentation)</a> &mdash; Details on templates, <code>--standalone</code> options, and default LaTeX writer behavior.
+          <a href="https://pandoc.org/MANUAL.html#templates" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Pandoc User’s Guide: Templates &amp; LaTeX Options</a>: Details on default templates, <code>--standalone</code> behavior, and macro variables.
         </li>
         <li style="margin-bottom: 8px;">
-          <a href="https://docs.overleaf.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Overleaf Official Documentation &amp; Knowledge Base</a> &mdash; Troubleshooting guides for LaTeX compilation errors and project configuration.
+          <a href="https://github.com/jgm/pandoc-templates/blob/master/common.latex" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Upstream Pandoc Templates: common.latex</a>: Reference implementation of <code>\tightlist</code>, <code>\pandocbounded</code>, and table package inclusions.
         </li>
         <li style="margin-bottom: 8px;">
-          <a href="../../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">ExtensionGuy Word to LaTeX Online Converter</a> &mdash; Convert Word (.docx) documents to clean, normalized LaTeX in your browser.
+          <a href="https://docs.overleaf.com/learn/how-to/Including_images_on_Overleaf" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Overleaf Documentation: Including Images</a>: Guidance on project folder structures, subdirectories, and graphic file formats.
         </li>
         <li style="margin-bottom: 8px;">
-          <a href="../../demos/overleaf-preamble-checker/" style="color: var(--accent); text-decoration: underline;">Interactive Overleaf Preamble Checker</a> &mdash; Live in-browser diagnostic tool for LaTeX preambles and Pandoc fragments.
+          <a href="https://docs.overleaf.com/learn/how-to/Choosing_a_LaTeX_compiler" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Overleaf Documentation: Choosing a LaTeX Compiler</a>: Overview of pdfLaTeX, XeLaTeX, and LuaLaTeX engine capabilities.
+        </li>
+        <li style="margin-bottom: 8px;">
+          <a href="../../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">ExtensionGuy Word to LaTeX Online Converter</a>: Convert Word (.docx) documents to clean, normalized LaTeX in your browser.
+        </li>
+        <li style="margin-bottom: 8px;">
+          <a href="../../demos/overleaf-preamble-checker/" style="color: var(--accent); text-decoration: underline;">Interactive Overleaf Preamble Checker</a>: Live in-browser diagnostic tool for LaTeX preambles and Pandoc fragments.
         </li>
       </ul>
     </section>
@@ -391,10 +548,13 @@
           Need to Convert Word Manuscripts to LaTeX?
         </h3>
         <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0; line-height: 1.55;">
-          Our Word to LaTeX browser extension cleans <code>\tightlist</code> and unwraps <code>\pandocbounded</code> commands directly inside browser memory before you copy to Overleaf.
+          Our browser Word to LaTeX converter cleans list formatting and unneeded macros directly in browser memory using WebAssembly before you export to Overleaf.
         </p>
       </div>
-      <a href="../../word-to-latex/" class="btn btn-ghost btn-sm" style="flex-shrink: 0;">Explore Word to LaTeX &rarr;</a>
+      <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+        <a href="../../word-to-latex-converter/" class="btn btn-primary btn-sm" style="flex-shrink: 0;">Open Online Converter &rarr;</a>
+        <a href="../../word-to-latex/" class="btn btn-ghost btn-sm" style="flex-shrink: 0;">Explore Word to LaTeX &rarr;</a>
+      </div>
     </div>
   </main>
 
