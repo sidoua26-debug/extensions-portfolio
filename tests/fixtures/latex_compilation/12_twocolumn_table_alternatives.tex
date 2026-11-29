@@ -1,0 +1,126 @@
+\documentclass[twocolumn]{article}
+\usepackage{booktabs}
+\usepackage{longtable}
+\begin{document}
+\section{First Section}
+Column text before table.
+
+% Alternative A: Single-page table spanning both columns using table* and tabular
+\begin{table*}[htbp]
+\centering
+\begin{tabular}{lll}
+\toprule
+Feature & Standard & Full \\
+\midrule
+Support & Yes & Yes \\
+\bottomrule
+\end{tabular}
+\caption{Full-width Table in Two-Column Document}
+\end{table*}
+
+\newpage
+% Alternative B: Switching to single-column layout for a multi-page table
+\onecolumn
+\begin{longtable}{ll}
+\caption{Multi-page Table in Temporary Single Column} \label{tab:twocol_multipage} \\
+\toprule
+Col 1 & Col 2 \\
+\midrule
+\endfirsthead
+\multicolumn{2}{c}%
+{{\bfseries Table \thetable\ continued from previous page}} \\
+\toprule
+Col 1 & Col 2 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{{Continued on next page}} \\
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Entry 1 & Data 1 \\
+Entry 2 & Data 2 \\
+Entry 3 & Data 3 \\
+Entry 4 & Data 4 \\
+Entry 5 & Data 5 \\
+Entry 6 & Data 6 \\
+Entry 7 & Data 7 \\
+Entry 8 & Data 8 \\
+Entry 9 & Data 9 \\
+Entry 10 & Data 10 \\
+Entry 11 & Data 11 \\
+Entry 12 & Data 12 \\
+Entry 13 & Data 13 \\
+Entry 14 & Data 14 \\
+Entry 15 & Data 15 \\
+Entry 16 & Data 16 \\
+Entry 17 & Data 17 \\
+Entry 18 & Data 18 \\
+Entry 19 & Data 19 \\
+Entry 20 & Data 20 \\
+Entry 21 & Data 21 \\
+Entry 22 & Data 22 \\
+Entry 23 & Data 23 \\
+Entry 24 & Data 24 \\
+Entry 25 & Data 25 \\
+Entry 26 & Data 26 \\
+Entry 27 & Data 27 \\
+Entry 28 & Data 28 \\
+Entry 29 & Data 29 \\
+Entry 30 & Data 30 \\
+Entry 31 & Data 31 \\
+Entry 32 & Data 32 \\
+Entry 33 & Data 33 \\
+Entry 34 & Data 34 \\
+Entry 35 & Data 35 \\
+Entry 36 & Data 36 \\
+Entry 37 & Data 37 \\
+Entry 38 & Data 38 \\
+Entry 39 & Data 39 \\
+Entry 40 & Data 40 \\
+Entry 41 & Data 41 \\
+Entry 42 & Data 42 \\
+Entry 43 & Data 43 \\
+Entry 44 & Data 44 \\
+Entry 45 & Data 45 \\
+Entry 46 & Data 46 \\
+Entry 47 & Data 47 \\
+Entry 48 & Data 48 \\
+Entry 49 & Data 49 \\
+Entry 50 & Data 50 \\
+Entry 51 & Data 51 \\
+Entry 52 & Data 52 \\
+Entry 53 & Data 53 \\
+Entry 54 & Data 54 \\
+Entry 55 & Data 55 \\
+Entry 56 & Data 56 \\
+Entry 57 & Data 57 \\
+Entry 58 & Data 58 \\
+Entry 59 & Data 59 \\
+Entry 60 & Data 60 \\
+Entry 61 & Data 61 \\
+Entry 62 & Data 62 \\
+Entry 63 & Data 63 \\
+Entry 64 & Data 64 \\
+Entry 65 & Data 65 \\
+Entry 66 & Data 66 \\
+Entry 67 & Data 67 \\
+Entry 68 & Data 68 \\
+Entry 69 & Data 69 \\
+Entry 70 & Data 70 \\
+Entry 71 & Data 71 \\
+Entry 72 & Data 72 \\
+Entry 73 & Data 73 \\
+Entry 74 & Data 74 \\
+Entry 75 & Data 75 \\
+Entry 76 & Data 76 \\
+Entry 77 & Data 77 \\
+Entry 78 & Data 78 \\
+Entry 79 & Data 79 \\
+Entry 80 & Data 80 \\
+\end{longtable}
+\twocolumn
+
+Column text resumed.
+\end{document}

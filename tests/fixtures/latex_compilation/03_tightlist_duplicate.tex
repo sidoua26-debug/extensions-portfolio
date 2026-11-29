@@ -1,0 +1,12 @@
+\documentclass{article}
+% Pre-existing definition
+\newcommand{\tightlist}{\setlength{\itemsep}{1pt}}
+% Compatibility definition using \providecommand
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\begin{document}
+\begin{itemize}
+  \tightlist
+  \item Item after duplicate definition
+\end{itemize}
+\end{document}

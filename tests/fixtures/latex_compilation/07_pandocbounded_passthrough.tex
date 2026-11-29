@@ -1,0 +1,9 @@
+\documentclass{article}
+\usepackage{graphicx}
+% Pass-through workaround: permits compilation but fails to constrain oversized images
+\providecommand{\pandocbounded}[1]{#1}
+\begin{document}
+% Testing oversized image (wide.png, 2000px wide):
+% Because the pass-through does not bound dimensions, this exceeds \linewidth.
+\noindent\pandocbounded{\includegraphics{wide.png}}
+\end{document}

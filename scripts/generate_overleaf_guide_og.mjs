@@ -293,8 +293,8 @@ const cardHtml = `<!DOCTYPE html>
             <div><span class="keyword">\\usepackage</span>{<span class="pkg">graphicx</span>,<span class="pkg">array</span>,<span class="pkg">calc</span>}</div>
           </div>
           <div class="card-footer-tag">
-            <span><span class="status-dot"></span>Overleaf &amp; TeX Live</span>
-            <span>Clean Compilation</span>
+            <span><span class="status-dot"></span>Overleaf Compatibility</span>
+            <span>Preamble Setup</span>
           </div>
         </div>
       </div>
