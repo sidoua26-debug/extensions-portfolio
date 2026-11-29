@@ -141,7 +141,7 @@
             <span class="badge badge-subtle">Published versions: Edge&nbsp;v1.0.7 · Chrome&nbsp;v1.0.7</span>
           </div>
           <h1 style="font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px;">
-            Word to LaTeX (Offline)
+            Word to LaTeX Offline Browser Extension
           </h1>
           <p style="font-size: 1.05rem; color: var(--text-secondary); margin: 0;">
             Fast, offline DOCX-to-LaTeX converter with math equation, table, and formatting preservation.
@@ -269,62 +269,62 @@
 
       <section style="margin-bottom: 40px;">
         <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          Why Convert Word to LaTeX Offline?
+          Why convert Word to LaTeX offline?
         </h2>
         <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px;">
-          Most online DOCX-to-LaTeX conversion services require uploading your unpublished academic manuscripts, proprietary corporate documents, and private math formulas to third-party cloud servers. These servers can log, retain, or index your content without your knowledge.
+          Converting Word documents to LaTeX often involves third-party web services that transmit document contents across the network. For authors working with sensitive research, unpublished manuscripts, or institutional documents, keeping files on the local computer is an important requirement.
         </p>
         <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px;">
-          Word to LaTeX (Offline) eliminates cloud risk by compiling the industry-standard Pandoc document engine directly into WebAssembly. When you drag and drop a .docx file into the extension, conversion happens inside your local browser memory in an isolated Web Worker thread.
+          Word to LaTeX Offline Browser Extension packages the open-source Pandoc document engine compiled to WebAssembly. Once installed in Microsoft Edge or Google Chrome, the extension runs directly in your browser toolbar without communicating with remote conversion servers or requiring an active internet connection.
         </p>
       </section>
 
       <section style="margin-bottom: 40px;">
         <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          Key Capabilities
+          Key capabilities
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
           <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Math & Equations</h3>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Preserves inline math ($...$) and display math (\[...\]), converting Word OMML structures accurately into clean LaTeX math syntax.</p>
+            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Math and equations</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Translates inline math ($...$) and display math (\[...\]) from standard Word OMML structures into clean LaTeX math syntax. Unsupported drawing shapes require manual LaTeX review.</p>
           </div>
           <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Tables & Alignment</h3>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Transforms complex Word tables into publication-grade booktabs or longtable LaTeX environments with correct column alignment.</p>
+            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Tables and alignment</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Transforms standard Word tables into clean booktabs or longtable LaTeX environments with column alignments. Multi-row merged grids may require post-conversion review.</p>
           </div>
           <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Document & Snippet Modes</h3>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Export either a complete standalone LaTeX document with full preamble (\documentclass, packages) or clean body snippets for Overleaf.</p>
+            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Document and snippet modes</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Export either a complete standalone LaTeX document with full preamble (\documentclass, packages) or clean body fragments for pasting into Overleaf.</p>
           </div>
           <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Offline Privacy</h3>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">No remote telemetry, no analytics scripts, and no outbound network calls. Safe for confidential and proprietary research.</p>
+            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; color: var(--text-main);">Offline privacy</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Executes locally within an isolated browser Web Worker. The extension contains no telemetry trackers, requests no broad host permissions, and makes no network calls during conversion.</p>
           </div>
         </div>
       </section>
 
       <section style="margin-bottom: 40px;" aria-labelledby="howToUseHeading">
         <h2 id="howToUseHeading" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          How to Use
+          How to use
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
               <div style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: bold; font-size: 0.9rem; margin-bottom: 12px;">1</div>
-              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Open Extension</h3>
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Open extension</h3>
               <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Click the Word to LaTeX icon in your Edge or Chrome toolbar to launch the popup.</p>
             </div>
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
               <div style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: bold; font-size: 0.9rem; margin-bottom: 12px;">2</div>
-              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Upload DOCX</h3>
-              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Drag and drop your Word document into the local file dropzone.</p>
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Select DOCX</h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Select or drag your Word document into the local file zone.</p>
             </div>
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
               <div style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: bold; font-size: 0.9rem; margin-bottom: 12px;">3</div>
               <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Copy LaTeX</h3>
-              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Copy the clean, compilable LaTeX code directly into Overleaf or TeXstudio.</p>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Copy the clean LaTeX markup directly into Overleaf, TeXstudio, or your local editor.</p>
             </div>
 
         </div>
@@ -336,27 +336,27 @@
 
       <section style="margin-bottom: 40px;" aria-labelledby="goodToKnowHeading">
         <h2 id="goodToKnowHeading" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          Good to Know
+          Good to know
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Offline WebAssembly</h3>
-              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Runs Pandoc WebAssembly locally in a client-side Web Worker; files do not leave your computer.</p>
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Bundled local WASM</h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">The extension bundles the compiled Pandoc WebAssembly binary locally, allowing immediate conversion without downloading web assets.</p>
             </div>
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Equations &amp; Tables</h3>
-              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Converts Word OMML equations into standard LaTeX math and tables into booktabs format.</p>
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">LaTeX source output</h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Emits LaTeX source markup (.tex), not a compiled PDF. Building a PDF requires a TeX engine such as TeX Live, MiKTeX, or Overleaf.</p>
             </div>
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Clean Syntax</h3>
-              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Normalizes and removes noisy artifacts like tightlist and pandocbounded.</p>
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Browser and memory</h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Requires a current version of Microsoft Edge or Google Chrome with support for Manifest V3 and WebAssembly. Large documents containing high-resolution images may require additional device memory.</p>
             </div>
 
             <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
-              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Fragment vs. Standalone</h3>
+              <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Fragment vs. standalone</h3>
               <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Choose LaTeX Fragment mode for existing Overleaf projects, or Complete Document mode for standalone .tex files with preambles.</p>
             </div>
 
@@ -365,20 +365,20 @@
 
       <section style="margin-bottom: 40px;">
         <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          Frequently Asked Questions
+          Frequently asked questions
         </h2>
         <div style="display: flex; flex-direction: column; gap: 16px;">
           <div style="padding: 16px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
             <strong style="display: block; font-size: 1rem; margin-bottom: 6px;">How does Word to LaTeX convert documents without an internet connection?</strong>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">The extension bundles a compiled WebAssembly binary of Pandoc. All parsing of DOCX XML structures, mathematical formulas, and tables executes within a dedicated local Web Worker thread inside your browser. No files are ever uploaded.</p>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">The extension bundles a compiled WebAssembly binary of Pandoc. Parsing of DOCX XML structures, mathematical formulas, and tables executes within a dedicated local Web Worker thread inside your browser. No files are uploaded to remote servers.</p>
           </div>
           <div style="padding: 16px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
             <strong style="display: block; font-size: 1rem; margin-bottom: 6px;">How does the extension compare to the online web converter?</strong>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">The installed extension provides persistent toolbar access, clipboard table paste, and completely offline functionality without loading web assets. If you prefer not to install an extension, our <a href="../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">free online converter</a> offers the same in-browser WebAssembly conversion directly on our website.</p>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">The installed extension provides persistent toolbar access, clipboard table paste, and offline functionality with bundled assets. If you prefer not to install an extension, our <a href="../word-to-latex-converter/" style="color: var(--accent); text-decoration: underline;">free online converter</a> offers the same in-browser WebAssembly conversion directly on our website.</p>
           </div>
           <div style="padding: 16px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
             <strong style="display: block; font-size: 1rem; margin-bottom: 6px;">Does the extension preserve equations and table formatting?</strong>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Yes. Word to LaTeX preserves inline and display equations, formats tables using clean booktabs or longtable syntax, and maintains document headings, bold/italics, and nested lists.</p>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Word to LaTeX converts inline and display OMML equations, formats tables using clean booktabs or longtable syntax, and maintains document headings, bold/italics, and nested lists where standard Word styles are present. Drawing shapes, floating textboxes, and custom SmartArt require manual formatting.</p>
           </div>
           <div style="padding: 16px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
             <strong style="display: block; font-size: 1rem; margin-bottom: 6px;">What are the output mode options?</strong>
@@ -386,14 +386,14 @@
           </div>
           <div style="padding: 16px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
             <strong style="display: block; font-size: 1rem; margin-bottom: 6px;">Is Word to LaTeX free to use?</strong>
-            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Yes, Word to LaTeX is 100% free with no ads, no subscriptions, and no account requirements. The source code is publicly available on GitHub for transparency and inspection, while third-party components are governed by their respective open-source licenses.</p>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">Yes, Word to LaTeX is free to use with no ads, no subscriptions, and no account requirements. The source code is publicly available on GitHub for transparency and inspection, while third-party components are governed by their respective open-source licenses.</p>
           </div>
         </div>
       </section>
 
       <section style="margin-bottom: 40px;" aria-labelledby="technicalGuidesHeading">
         <h2 id="technicalGuidesHeading" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          Technical Guides &amp; Documentation
+          Technical guides and documentation
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
           <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); display: flex; flex-direction: column; justify-content: space-between;">
@@ -428,7 +428,7 @@
 
       <section style="margin-bottom: 40px;" aria-labelledby="licensesHeading">
         <h2 id="licensesHeading" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-          Source Code &amp; Third-Party Licenses
+          Source code and third-party licenses
         </h2>
         <div style="padding: 20px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
           <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px;">
