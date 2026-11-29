@@ -3,27 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Redact and Black Out Text in a PDF Offline — ExtensionGuy</title>
-  <meta name="description" content="Learn how to black out and redact text in a PDF locally in your browser without file uploads. Mask names or addresses and verify output before sharing.">
+  <title>How to Redact a PDF Without Uploading It | ExtensionGuy</title>
+  <meta name="description" content="Redact sensitive text, names and addresses in a PDF directly in your browser. Learn how to black out information and verify the exported document.">
 
   <link rel="canonical" href="https://extensionguy.me/guides/redact-pdf-without-uploading/">
   <link rel="alternate" hreflang="en" href="https://extensionguy.me/guides/redact-pdf-without-uploading/">
   <link rel="alternate" hreflang="x-default" href="https://extensionguy.me/guides/redact-pdf-without-uploading/">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Redact and Black Out Text in a PDF Offline">
-  <meta property="og:description" content="Learn how to black out and redact text in a PDF locally in your browser without file uploads. Mask names or addresses and verify output before sharing.">
+  <meta property="og:title" content="How to Redact a PDF Without Uploading It">
+  <meta property="og:description" content="Redact sensitive text, names and addresses in a PDF directly in your browser. Learn how to black out information and verify the exported document.">
   <meta property="og:url" content="https://extensionguy.me/guides/redact-pdf-without-uploading/">
   <meta property="og:image" content="https://extensionguy.me/assets/og/guide-redact-pdf-without-uploading-1200x630.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Redact PDFs without uploading — A practical guide to local PDF redaction">
+  <meta property="og:image:alt" content="How to redact a PDF without uploading it. A practical guide to browser-based PDF redaction and blackout workflows.">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Redact and Black Out Text in a PDF Offline">
-  <meta name="twitter:description" content="Learn how to black out and redact text in a PDF locally in your browser without file uploads. Mask names or addresses and verify output before sharing.">
+  <meta name="twitter:title" content="How to Redact a PDF Without Uploading It">
+  <meta name="twitter:description" content="Redact sensitive text, names and addresses in a PDF directly in your browser. Learn how to black out information and verify the exported document.">
   <meta name="twitter:image" content="https://extensionguy.me/assets/og/guide-redact-pdf-without-uploading-1200x630.png?v=2">
-  <meta name="twitter:image:alt" content="Redact PDFs without uploading — A practical guide to local PDF redaction">
+  <meta name="twitter:image:alt" content="How to redact a PDF without uploading it. A practical guide to browser-based PDF redaction and blackout workflows.">
 
   <link rel="icon" type="image/png" sizes="96x96" href="../../assets/icons/favicon-96.png">
   <link rel="icon" type="image/png" sizes="48x48" href="../../assets/icons/favicon-48.png?v=2">
@@ -75,6 +75,35 @@
       border-radius: var(--r-md);
       padding: 20px;
     }
+    .jump-nav {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-page);
+      border-radius: var(--r-md);
+      padding: 16px 20px;
+      margin-bottom: 32px;
+    }
+    .jump-nav-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .jump-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.88rem;
+    }
+    .jump-links a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
   </style>
 
   <script type="application/ld+json">
@@ -85,11 +114,11 @@
       "@type": ["Article", "TechArticle"],
       "@id": "https://extensionguy.me/guides/redact-pdf-without-uploading/#article",
       "url": "https://extensionguy.me/guides/redact-pdf-without-uploading/",
-      "headline": "How to Redact and Black Out Text in a PDF Without Uploading It",
-      "description": "Learn how to black out and redact text in a PDF locally in your browser without file uploads. Mask names or addresses and verify output before sharing.",
+      "headline": "How to Redact a PDF Without Uploading It",
+      "description": "Redact sensitive text, names and addresses in a PDF directly in your browser. Learn how to black out information and verify the exported document.",
       "inLanguage": "en",
       "datePublished": "2026-11-11",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-29",
       "author": {
         "@type": "Person",
         "name": "Sid",
@@ -162,18 +191,34 @@
       <span aria-current="page" style="color: var(--text-main); font-weight: 600;">Redact PDF Without Uploading</span>
     </nav>
 
-    <header style="margin-bottom: 32px; border-bottom: 1px solid var(--border-page); padding-bottom: 24px;">
+    <header style="margin-bottom: 28px; border-bottom: 1px solid var(--border-page); padding-bottom: 24px;">
       <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 12px;">
         <span class="badge badge-subtle">Security &amp; Privacy</span>
-        <span style="font-size: 0.85rem; color: var(--text-tertiary);">November 2026 · 7 min read</span>
+        <span style="font-size: 0.85rem; color: var(--text-tertiary);">Updated November 2026 · 8 min read</span>
       </div>
       <h1 style="font-size: clamp(2rem, 4vw, 2.7rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; color: var(--text-main); line-height: 1.25;">
-        How to Redact and Black Out Text in a PDF Without Uploading It
+        How to Redact a PDF Without Uploading It
       </h1>
       <p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-        Open a PDF in your browser, mark the areas you want to hide, and download a redacted copy. Whether you need to black out a street address, account number, or personal name on a bank statement or contract, Offline PDF Studio processes your document directly on your local workstation without requiring an account or file upload. Follow these practical steps to frame blackout boxes and verify the exported file before sharing.
+        To redact a PDF without uploading it, open Offline PDF Studio in your browser, draw blackout boxes over sensitive details, and select Redact, verify and download. The tool renders marked pages to flattened images locally, discarding underlying text streams. Whether you need to black out a street address, account number, or personal name on a bank statement or contract, document processing takes place directly on your workstation without accounts or remote servers.
       </p>
     </header>
+
+    <!-- Table of Contents Jump Nav -->
+    <nav class="jump-nav" aria-label="Guide sections">
+      <div class="jump-nav-title">Jump to Section</div>
+      <ul class="jump-links">
+        <li><a href="#why-overlays-fail">Visual Boxes vs Redaction</a></li>
+        <li><a href="#step-by-step-workflow">Step-by-Step Workflow</a></li>
+        <li><a href="#common-scenarios">Common Blackout Scenarios</a></li>
+        <li><a href="#searchable-vs-scanned">Searchable vs Scanned PDFs</a></li>
+        <li><a href="#exported-content">Exported PDF Contents</a></li>
+        <li><a href="#verification-checklist">Verification Checklist</a></li>
+        <li><a href="#operational-limits">Operational Limits</a></li>
+        <li><a href="#faqHeading">Questions &amp; Answers</a></li>
+        <li><a href="#primary-references">References</a></li>
+      </ul>
+    </nav>
 
     <!-- Interactive Tool Banner -->
     <div style="background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md); padding: 20px; margin-bottom: 36px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; box-shadow: var(--shadow-sm);">
@@ -186,10 +231,26 @@
       <a href="../../pdf-tools/" class="btn btn-primary btn-sm">Open Offline PDF Studio &rarr;</a>
     </div>
 
-    <!-- Section 1: Step-by-Step Practical Walkthrough -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 1: Visual Overlays vs True Redaction -->
+    <section id="why-overlays-fail" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        Step-by-Step Redaction Workflow
+        Why visual black rectangles fail to protect sensitive data
+      </h2>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        A frequent issue in document security occurs when standard drawing or annotation tools are used to hide private details. In many generic PDF viewers or presentation programs, drawing a dark rectangle over a word simply adds a graphical shape object on top of the existing page content stream.
+      </p>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        Because standard PDF content streams separate vector drawing paths from text instructions, the underlying character codes, font mappings, and word coordinates remain present beneath an overlay box. Anyone opening such a file can drag a cursor over the box, copy the text to their clipboard, or extract it with automated scripts. Dedicated redaction software or rasterization engines avoid this by removing or flattening the text layer.
+      </p>
+      <div class="guide-callout">
+        <strong>Technical Fact:</strong> Adding visual shape annotations over text without rasterization or stream scrubbing leaves underlying character data accessible to search filters, screen readers, and text extractors. True redaction requires removing the underlying text operators from the content stream.
+      </div>
+    </section>
+
+    <!-- Section 2: Step-by-Step Practical Walkthrough -->
+    <section id="step-by-step-workflow" style="margin-bottom: 40px;">
+      <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
+        Step-by-step redaction workflow in Offline PDF Studio
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px;">
         Follow these seven steps to load your document, mask private details, and download an updated PDF:
@@ -208,7 +269,7 @@
           <strong>Adjust or remove incorrect regions using the actual available controls:</strong> If you place a box mistakenly, select <strong>Undo</strong> to remove the most recent box on the current page. If a page contains an entire sensitive schedule or table, select <strong>Cover whole page</strong> to obscure the full sheet in one click. The panel lists active box coordinates below the form.
         </li>
         <li style="margin-bottom: 12px;">
-          <strong>Review every relevant page, using preview zoom where helpful:</strong> Use the zoom controls (Fit, 100%, or the Inspect tool which magnifies between 200% and 300%) to inspect fine text, account numbers, and table cells. You must find and mark other sensitive occurrences across all pages yourself; the tool does not scan or auto-select terms across the document.
+          <strong>Review every relevant page, using preview zoom where helpful:</strong> Use the zoom controls (Fit, In to 125%, Reset to 100%, or the Inspect tool which magnifies between 200% and 300%) to inspect fine text, account numbers, and table cells. You must find and mark other sensitive occurrences across all pages yourself; the tool does not scan or auto-select terms across the document.
         </li>
         <li style="margin-bottom: 12px;">
           <strong>Select &ldquo;Redact, verify and download&rdquo;:</strong> Click the primary action button. The engine draws blackout rectangles over marked areas, rasterizes marked pages to image canvases, copies unmarked pages directly, clears standard metadata fields, and initiates a file download.
@@ -219,10 +280,10 @@
       </ol>
     </section>
 
-    <!-- Common Blackout Scenarios -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 3: Common Blackout Scenarios -->
+    <section id="common-scenarios" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        Common Blackout and Masking Scenarios
+        Common redaction scenarios: names, addresses, and account numbers
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px;">
         Different documents present distinct privacy requirements. Use these focused techniques when preparing documents for distribution:
@@ -255,39 +316,31 @@
       </div>
     </section>
 
-    <!-- Section 2: Browser Processing & Privacy -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 4: Searchable Text PDFs vs Scanned Images -->
+    <section id="searchable-vs-scanned" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        Local Device Processing and Network Boundaries
+        Searchable text PDFs versus scanned document images
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        When visiting Offline PDF Studio, your browser downloads standard static web assets (HTML, stylesheets, scripts, and interface icons) from the hosting server. Once those client assets arrive, your selected PDF file is opened and processed locally on your device.
+        Understanding how your source document was produced helps clarify what redaction accomplishes:
       </p>
+      <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 16px;">
+        <li style="margin-bottom: 10px;">
+          <strong>Digital Vector PDFs:</strong> Generated directly from text processors like Word, Google Docs, or LaTeX. These documents contain distinct character streams, font encodings, and vector coordinates. When marked pages are redacted in Offline PDF Studio, the vector text operators are discarded and the page is converted to an image.
+        </li>
+        <li style="margin-bottom: 10px;">
+          <strong>Scanned Document Images:</strong> Produced by physical scanners or mobile cameras. These files consist of raw bitmap images, though some include an invisible optical character recognition (OCR) text layer behind the image. Redaction bakes blackout boxes into the canvas pixels and produces a fresh image without hidden OCR streams on marked pages.
+        </li>
+      </ul>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        File reading, page decoding, canvas rendering, and export building take place within local browser memory. The document contents are not sent to cloud conversion APIs or remote processing services. For details on asset delivery and website data practices, review the <a href="../../privacy#website" style="color: var(--accent); text-decoration: underline;">ExtensionGuy Privacy Policy</a>.
+        In both cases, selective rasterization produces an opaque pixel matrix on marked pages, removing the underlying text layer.
       </p>
     </section>
 
-    <!-- Section 3: Visual Overlays vs True Redaction -->
-    <section style="margin-bottom: 40px;">
+    <!-- Section 5: What the Exported PDF Contains -->
+    <section id="exported-content" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        Understanding Overlay Shapes and Underlying Text Streams
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        A recurring issue in document security occurs when standard drawing or annotation tools are used to hide private details. In many generic PDF viewers or presentation programs, drawing a dark rectangle over a word simply adds a graphical shape object on top of the existing page content stream.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Because standard PDF streams separate vector drawing paths from text instructions, the underlying character codes, font mappings, and word coordinates remain present beneath an overlay box. Anyone opening such a file can drag a cursor over the box, copy the text to their clipboard, or extract it with automated scripts. Dedicated redaction software or rasterization engines avoid this by removing or flattening the text layer.
-      </p>
-      <div class="guide-callout">
-        <strong>Observation:</strong> Adding visual shape annotations over text without rasterization or stream scrubbing leaves underlying character data accessible to search filters, screen readers, and text extractors.
-      </div>
-    </section>
-
-    <!-- Section 4: What the Exported PDF Contains -->
-    <section style="margin-bottom: 40px;">
-      <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        What the Exported PDF File Actually Contains
+        What the exported document contains and metadata boundaries
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
         When you select <em>&ldquo;Redact, verify and download&rdquo;</em>, the local engine applies selective page handling rather than rebuilding every page identically:
@@ -307,33 +360,17 @@
         </div>
       </div>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        <strong>Impact on Text Selection, Search, and Accessibility:</strong> On marked pages, because text is converted into image pixels, standard in-page search and clipboard selection do not function. Assistive technology such as screen readers cannot read text from these flattened pages unless optical character recognition (OCR) is applied later.
+        <strong>Impact on Text Selection, Search, and Accessibility:</strong> On marked pages, because text is converted into image pixels, standard in-page search and clipboard selection do not function. Assistive technology such as screen readers cannot read text from these flattened pages unless optical character recognition (OCR) is applied later. Note that while rasterization removes the original text layer from marked pages, visible text outside blackout boxes is preserved as image pixels and can still be recovered using OCR tools. Conversely, text extraction testing is not sufficient on its own to certify document sanitization across uninspected internal streams, vector paths, or unmarked pages.
       </p>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
         <strong>Document Information Fields:</strong> During export, the engine replaces the standard Document Information dictionary entries (Title, Author, Subject, Keywords, Creator, and Producer) with empty strings. Clearing these standard fields removes top-level file properties, but it does not inspect or certify the absence of identities, file paths, or private data in other structures (such as uninspected XML metadata packets, embedded font names, or embedded images).
       </p>
     </section>
 
-    <!-- Section 5: Boundaries & File Limits -->
-    <section style="margin-bottom: 40px;">
-      <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        Operational Boundaries and Limits
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
-        Because all document operations execute within client memory, specific boundaries apply:
-      </p>
-      <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 16px;">
-        <li style="margin-bottom: 8px;"><strong>File Size Limit:</strong> Maximum input document size is 25 megabytes.</li>
-        <li style="margin-bottom: 8px;"><strong>Page Count Limit:</strong> Maximum document length is 200 pages.</li>
-        <li style="margin-bottom: 8px;"><strong>Encrypted Files:</strong> Password-protected or encrypted PDFs must be decrypted prior to loading.</li>
-        <li style="margin-bottom: 8px;"><strong>Manual Discovery:</strong> Users must locate each sensitive record across pages manually.</li>
-      </ul>
-    </section>
-
     <!-- Section 6: Verification Procedure -->
-    <section style="margin-bottom: 40px;">
+    <section id="verification-checklist" style="margin-bottom: 40px;">
       <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
-        How to Check the Exported File Before Sharing
+        Practical verification checklist for exported files
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
         Before distributing an exported PDF, conduct visual checks in an ordinary document viewer. If you have access to terminal tools, optional command-line utilities provide additional inspection.
@@ -355,7 +392,7 @@
       </ol>
 
       <h3 style="font-size: 1.15rem; font-weight: 600; color: var(--text-main); margin-top: 20px; margin-bottom: 10px;">
-        Optional Secondary Verification: Command-Line Utilities (Poppler)
+        Secondary Verification: Command-Line Utilities (Poppler)
       </h3>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 12px;">
         Command-line utilities such as <code style="font-family: var(--font-mono, monospace);">pdftotext</code> and <code style="font-family: var(--font-mono, monospace);">pdfinfo</code> from the Poppler package allow technical inspection of text streams and file properties:
@@ -376,43 +413,63 @@
       </ol>
     </section>
 
+    <!-- Section 7: Boundaries & File Limits -->
+    <section id="operational-limits" style="margin-bottom: 40px;">
+      <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 14px;">
+        Operational limits and legal compliance considerations
+      </h2>
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px;">
+        Because all document operations execute within client memory, specific boundaries apply:
+      </p>
+      <ul style="color: var(--text-secondary); line-height: 1.7; padding-left: 20px; margin-bottom: 16px;">
+        <li style="margin-bottom: 8px;"><strong>File Size Limit:</strong> Maximum input document size is 25 megabytes.</li>
+        <li style="margin-bottom: 8px;"><strong>Page Count Limit:</strong> Maximum document length is 200 pages.</li>
+        <li style="margin-bottom: 8px;"><strong>Encrypted Files:</strong> Password-protected or encrypted PDFs must be decrypted prior to loading.</li>
+        <li style="margin-bottom: 8px;"><strong>Manual Review:</strong> Users must locate and mark each sensitive record across pages manually.</li>
+        <li style="margin-bottom: 8px;"><strong>Rotated Pages:</strong> Unmarked pages preserve their original rotation angles (such as 90-degree landscape rotations), but coordinate entry and box placement on rotated pages require careful manual verification.</li>
+        <li style="margin-bottom: 8px;"><strong>Embedded Images and Forms:</strong> Redaction flattens user-marked page areas to canvas pixels, but the tool does not inspect or sanitize standalone form fields (AcroForm), interactive scripts, or embedded raw image streams on unmarked pages.</li>
+        <li style="margin-bottom: 8px;"><strong>Offline Availability:</strong> Initial application loading requires network connectivity to download the interface assets and PDF.js worker module. In test environments, offline processing was demonstrated after the application and worker were loaded into browser memory; simply opening the page without pre-loading these components does not ensure offline availability for every document.</li>
+        <li style="margin-bottom: 8px;"><strong>Legal and Court Requirements:</strong> Rasterization removes the original searchable text layer from marked pages, while blackout boxes cover selected regions in the resulting image. Users must still verify that sensitive information is not visible elsewhere in the exported document. Official legal filings (such as court submissions governed by Federal Rule of Civil Procedure 5.2) often enforce precise redaction guidelines, and users remain responsible for verifying compliance with applicable court rules and data protection standards.</li>
+      </ul>
+    </section>
+
     <!-- Frequently Asked Questions -->
-    <section style="margin-bottom: 40px;" aria-labelledby="faqHeading">
-      <h2 id="faqHeading" style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 16px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
-        Frequently Asked Questions About PDF Redaction
+    <section id="faqHeading" style="margin-bottom: 40px;" aria-labelledby="faqTitle">
+      <h2 id="faqTitle" style="font-size: 1.5rem; font-weight: 700; color: var(--text-main); margin-bottom: 16px; border-bottom: 1px solid var(--border-page); padding-bottom: 8px;">
+        Frequently asked questions about PDF redaction
       </h2>
       <div style="display: flex; flex-direction: column; gap: 16px;">
         <div style="padding: 18px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
           <h3 style="font-size: 1rem; font-weight: 700; margin: 0 0 8px; color: var(--text-main); line-height: 1.4;">How can I black out text in a PDF without uploading it to a cloud server?</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-            You can use a client-side browser application such as <a href="../../pdf-tools/" style="color: var(--accent); text-decoration: underline;">Offline PDF Studio</a>. Because processing runs via local JavaScript and WebAssembly within your browser sandbox, document parsing, blackout box placement, and page rendering execute on your local device without transmitting document bytes to a remote server.
+            You can use a client-side browser application such as <a href="../../pdf-tools/" style="color: var(--accent); text-decoration: underline;">Offline PDF Studio</a>. Because processing runs via client-side JavaScript and HTML5 Canvas within your browser sandbox, document parsing, blackout box placement, and page rendering execute on your local device without transmitting document bytes to a remote server.
           </p>
         </div>
         <div style="padding: 18px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
           <h3 style="font-size: 1rem; font-weight: 700; margin: 0 0 8px; color: var(--text-main); line-height: 1.4;">Why is drawing a black rectangle in basic PDF viewers not secure redaction?</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-            Standard PDF viewers and markup tools typically place black rectangles as visual overlay annotations above the content stream. The underlying text characters, words, and coordinates remain embedded in the document layer, allowing readers to select, copy, or search them. In contrast, selective rasterization renders marked pages to high-density bitmap canvases with blackout rectangles baked into the image matrix, replacing vector text operators on those pages. However, this process does not provide comprehensive sanitization of the entire document—unmarked pages retain their original vector text, and uninspected internal metadata streams may persist unless individually reviewed.
+            Standard PDF viewers and markup tools typically place black rectangles as visual overlay annotations above the content stream. The underlying text characters, words, and coordinates remain embedded in the document layer, allowing readers to select, copy, or search them. In contrast, selective rasterization renders marked pages to high-density bitmap canvases with blackout rectangles baked into the image matrix, replacing vector text operators on those pages. Unmarked pages retain their original vector text, and uninspected internal metadata streams may persist unless individually reviewed.
           </p>
         </div>
         <div style="padding: 18px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
           <h3 style="font-size: 1rem; font-weight: 700; margin: 0 0 8px; color: var(--text-main); line-height: 1.4;">Does redacting a PDF locally require an account, payment, or network access?</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-            No. Offline PDF Studio requires no account creation, sign-in, or payment. Once the web application assets are loaded in your browser, the redaction workflow functions offline without internet connectivity. Supported processing boundaries accommodate single documents up to 25 MB and 200 pages directly in local memory.
+            Offline PDF Studio requires no account creation, sign-in, or payment. Initial page access requires network connectivity to download the web interface and PDF.js worker. In tests, offline processing was demonstrated after the application assets and worker were loaded into browser memory. Simply navigating to the URL without pre-loading these components does not ensure offline availability for every document. Supported processing boundaries accommodate single documents up to 25 MB and 200 pages directly in local memory.
           </p>
         </div>
         <div style="padding: 18px; background: var(--bg-surface); border: 1px solid var(--border-page); border-radius: var(--r-md);">
           <h3 style="font-size: 1rem; font-weight: 700; margin: 0 0 8px; color: var(--text-main); line-height: 1.4;">How can I verify that blacked-out text cannot be recovered before sharing?</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-            Open the exported PDF in a standalone viewer or browser tab and attempt to highlight, copy, or search for text across the blacked-out area. On rasterized pages, the underlying text characters are no longer selectable because they have been converted into image pixels. To confirm that sensitive information does not remain elsewhere in the file, verify that target terms do not appear on unmarked pages, inspect document properties for residual metadata, and test with text extraction utilities when distributing sensitive files.
+            Open the exported PDF in a standalone viewer or browser tab and attempt to highlight, copy, or search for text across the blacked-out area. On rasterized pages, the underlying text characters are no longer selectable because they have been converted into image pixels. However, visible text outside blackout boxes remains readable and can still be processed with OCR. To confirm that sensitive information does not remain elsewhere in the file, verify that target terms do not appear on unmarked pages, inspect document properties for residual metadata, and test with text extraction utilities when distributing sensitive files.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Section 7: Authoritative References -->
-    <section style="margin-bottom: 40px; border-top: 1px solid var(--border-page); padding-top: 24px;">
+    <!-- Section 8: Authoritative References -->
+    <section id="primary-references" style="margin-bottom: 40px; border-top: 1px solid var(--border-page); padding-top: 24px;">
       <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin-bottom: 12px;">
-        Primary Documentation References
+        Primary documentation references
       </h2>
       <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; padding-left: 20px;">
         <li style="margin-bottom: 6px;">

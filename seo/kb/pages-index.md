@@ -1,6 +1,6 @@
 # Pages Index: ExtensionGuy
 
-Last updated: 2026-11-23  
+Last updated: 2026-11-29
 Derived from: `sitemap.xml` (27 verified URLs)
 
 ## Tool & Core Pages
@@ -10,7 +10,7 @@ Derived from: `sitemap.xml` (27 verified URLs)
 | `https://extensionguy.me/` | `index.html` | Homepage & product portfolio | — |
 | `https://extensionguy.me/word-to-latex-converter/` | `word-to-latex-converter/index.html` | Online DOCX to LaTeX WebAssembly converter | `proof-converter-image-zip-delivery` |
 | `https://extensionguy.me/word-to-latex/` | `word-to-latex/index.html` | Word to LaTeX (Offline) extension product page | — |
-| `https://extensionguy.me/pdf-tools/` | `pdf-tools/index.html` | Offline PDF Studio & redaction tool | — |
+| `https://extensionguy.me/pdf-tools/` | `pdf-tools/index.html` | Offline PDF Studio & redaction tool | `proof-pdf-redaction-zero-network-egress`, `proof-pdf-redaction-selective-rasterization` |
 | `https://extensionguy.me/table-extractor/` | `table-extractor/index.html` | Table Extractor extension product page | — |
 | `https://extensionguy.me/bulkgrab/` | `bulkgrab/index.html` | BulkGrab extension product page | — |
 | `https://extensionguy.me/seo-inspector/` | `seo-inspector/index.html` | SEO Inspector extension product page | — |
@@ -43,4 +43,4 @@ Derived from: `sitemap.xml` (27 verified URLs)
 | `https://extensionguy.me/guides/html-table-to-excel/` | `guides/html-table-to-excel/index.html` | Extracting raw HTML tables into formatted spreadsheets | — |
 | `https://extensionguy.me/guides/audit-json-ld-and-headings-in-browser/` | `guides/audit-json-ld-and-headings-in-browser/index.html` | Inspecting structured data and heading hierarchies in DOM | — |
 | `https://extensionguy.me/guides/download-multiple-pdfs/` | `guides/download-multiple-pdfs/index.html` | Downloading multiple PDF documents in the browser | — |
-| `https://extensionguy.me/guides/redact-pdf-without-uploading/` | `guides/redact-pdf-without-uploading/index.html` | Client-side visual PDF redaction | — |
+| `https://extensionguy.me/guides/redact-pdf-without-uploading/` | `guides/redact-pdf-without-uploading/index.html` | Client-side visual PDF redaction | `proof-pdf-redaction-zero-network-egress`, `proof-pdf-redaction-selective-rasterization` |
